@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Grid — Nordic</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="header header-dark">
+    <div class="container header-bottom">
+      <a class="logo" href="index.html">NORDIC</a>
+      <nav class="nav-static" aria-label="Навигация по страницам">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="grid.html">CSS Grid</a></li>
+          <li><a href="form.html">Форма</a></li>
+          <li><a href="demo.html">Демо</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Лабораторная работа № 6: CSS Grid</h1>
+
+    <section class="section">
+      <h2>1. Композиция Пита Мондриана</h2>
+      <div class="mondrian">
+        <div class="m1"></div>
+        <div class="m2"></div>
+        <div class="m3"></div>
+        <div class="m4"></div>
+        <div class="m5"></div>
+        <div class="m6"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>2. Информационная панель</h2>
+      <div class="dashboard">
+        <aside class="dash-side">
+          <h3>Меню отчётов</h3>
+          <ul>
+            <li><a href="#g1">Общая выручка</a></li>
+            <li><a href="#g2">Банкеты</a></li>
+            <li><a href="#g3">Фуршеты</a></li>
+            <li><a href="#g4">Доставка</a></li>
+            <li><a href="#g5">Постоянные клиенты</a></li>
+            <li><a href="#g6">Новые заказы</a></li>
+          </ul>
+        </aside>
+
+        <div class="dash-main">
+          <article class="dash-card g1" id="g1">
+            <h3>График 1</h3>
+            <svg viewBox="0 0 300 80" width="300" height="80" role="img" aria-label="График роста">
+              <polyline fill="none" stroke="#181c23" stroke-width="3" points="10,70 80,50 150,55 220,25 290,10" />
+            </svg>
+          </article>
+          <article class="dash-card g2" id="g2">
+            <h3>График 2</h3>
+            <svg viewBox="0 0 120 80" width="120" height="80" role="img" aria-label="Столбцы">
+              <rect x="15" y="35" width="18" height="40" fill="#181c23" />
+              <rect x="50" y="20" width="18" height="55" fill="#4b5563" />
+              <rect x="85" y="10" width="18" height="65" fill="#9ca3af" />
+            </svg>
+          </article>
+          <article class="dash-card g3" id="g3">
+            <h3>График 3</h3>
+            <svg viewBox="0 0 120 80" width="120" height="80" role="img" aria-label="Линия">
+              <polyline fill="none" stroke="#2563eb" stroke-width="3" points="10,60 45,35 80,45 110,15" />
+            </svg>
+          </article>
+          <article class="dash-card g4" id="g4">
+            <h3>График 4</h3>
+            <svg viewBox="0 0 120 80" width="120" height="80" role="img" aria-label="Кольцо">
+              <circle cx="60" cy="40" r="26" fill="none" stroke="#181c23" stroke-width="10" stroke-dasharray="110 50" />
+            </svg>
+          </article>
+          <article class="dash-card g5" id="g5">
+            <h3>График 5</h3>
+            <svg viewBox="0 0 180 80" width="180" height="80" role="img" aria-label="Диаграмма">
+              <rect x="20" y="30" width="24" height="45" fill="#181c23" />
+              <rect x="65" y="18" width="24" height="57" fill="#181c23" />
+              <rect x="110" y="12" width="24" height="63" fill="#181c23" />
+            </svg>
+          </article>
+          <article class="dash-card g6" id="g6">
+            <h3>График 6</h3>
+            <svg viewBox="0 0 180 80" width="180" height="80" role="img" aria-label="Тренд">
+              <polyline fill="none" stroke="#16a34a" stroke-width="3" points="10,55 55,40 100,25 165,12" />
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Галерея квадратных изображений</h2>
+      <div class="gallery-ram">
+        <div class="gallery-cell">
+          <img src="img/chef.jpg" alt="Подача блюд на кухне" width="300" height="300">
+          <a class="btn btn-light" href="form.html">Заказать</a>
+        </div>
+        <div class="gallery-cell">
+          <img src="img/video-cover.jpg" alt="Сервировка стола" width="300" height="300">
+          <a class="btn btn-light" href="form.html">Заказать</a>
+        </div>
+        <div class="gallery-cell">
+          <img src="img/chef.jpg" alt="Дегустационный сет" width="300" height="300">
+          <a class="btn btn-light" href="form.html">Заказать</a>
+        </div>
+        <div class="gallery-cell">
+          <img src="img/video-cover.jpg" alt="Авторские закуски" width="300" height="300">
+          <a class="btn btn-light" href="form.html">Заказать</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Нордик кейтеринг</p>
+      <ul class="footer-pages">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="form.html">Регистрация</a></li>
+        <li><a href="demo.html">Анимация</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
