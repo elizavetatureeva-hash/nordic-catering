@@ -2,128 +2,209 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nordic — кейтеринг в Санкт-Петербурге</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <div>
-      <span>Кейтеринг в Санкт-Петербурге</span>
-      <a href="tel:+79211234567">+7 921 123 45 67</a>
-      <a href="mailto:contact@nordic-catering.ru">contact@nordic-catering.ru</a>
-    </div>
-    <div>
-      <a href="index.html">NORDIC</a>
-      <nav>
-        <ul>
-          <li><a href="#event-type">Вид мероприятия</a></li>
-          <li><a href="#events">События</a></li>
-          <li><a href="#venues">Площадки</a></li>
-          <li><a href="#services">Услуги</a></li>
-          <li><a href="#about">О компании</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
 
-  <main>
-    <section>
-      <p>Добро пожаловать</p>
-      <h1>Безупречный кейтеринг на Вашем мероприятии</h1>
-      <p>
-        От завораживающих локаций до изысканных блюд. Ресторан — как система первоклассного обслуживания с элегантными приёмами в качестве искусства.
-      </p>
-      <div>
-        <span>Лучший кейтеринг года</span>
-        <strong>WHERETOEAT</strong>
+  <div class="hero-box">
+    <header class="header">
+      <div class="container">
+        <div class="header-top">
+          <span class="header-city">Кейтеринг в Санкт-Петербурге</span>
+          <a href="tel:+79211234567">+7 921 123 45 67</a>
+          <a href="mailto:contact@nordic-catering.ru">contact@nordic-catering.ru</a>
+        </div>
+        <div class="header-bottom">
+          <a class="logo" href="index.html">NORDIC</a>
+          <nav class="nav" aria-label="Основная навигация">
+            <ul class="nav-list">
+              <li><a href="#about">Вид мероприятия</a></li>
+              <li><a href="#events">События</a></li>
+              <li><a href="#places">Площадки</a></li>
+              <li><a href="#services">Услуги</a></li>
+              <li><a href="#chef">О компании</a></li>
+              <li><a href="form.html">Форма</a></li>
+            </ul>
+          </nav>
+          <button class="menu-toggle" type="button">
+            <span class="sr-only">Открыть меню</span>
+            ☰
+          </button>
+        </div>
       </div>
-      <a href="#contacts">Оставить заявку</a>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Добро пожаловать</p>
+          <h1 class="hero-title">Безупречный кейтеринг на Вашем мероприятии</h1>
+          <p class="hero-desc">
+            От завораживающих локаций до изысканных блюд. Ресторан — как система первоклассного обслуживания с элегантными приёмами в качестве искусства.
+          </p>
+        </div>
+        <div class="hero-footer">
+          <div class="hero-award">
+            <span>Лучший кейтеринг года</span>
+            <strong>WHERETOEAT</strong>
+          </div>
+          <a class="btn btn-light" href="form.html">Оставить заявку</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <main id="main-content">
+    <section class="section" id="about">
+      <div class="container">
+        <div class="two-col">
+          <span class="label">О нас</span>
+          <div class="col-content">
+            <h2 class="section-heading">
+              Мы поможем сделать ваше мероприятие особенным, чтобы ваши гости запомнили праздник надолго.
+            </h2>
+            <div class="text-columns">
+              <p>
+                Nordic — это 5 лет успешной работы, которые начинаются с небольшого закрытого проекта в рамках студии и авторского курса. С каждым годом мы совершенствуем сервис, расширяем команду и создаём уникальные гастрономические концепции.
+              </p>
+              <p>
+                Наша команда выезжает на мероприятия от 15 до 1000 гостей. Мы работаем в Санкт-Петербурге, Ленинградской области и других регионах. Высокий уровень обслуживания, эстетика подачи и безупречный вкус — наш главный стандарт.
+              </p>
+            </div>
+            <a class="btn btn-dark" href="#chef">Подробнее о компании</a>
+          </div>
+        </div>
+
+        <ul class="stats">
+          <li>
+            <strong class="stat-value">200 <span>+</span></strong>
+            <p class="stat-label">довольных постоянных клиентов</p>
+          </li>
+          <li>
+            <strong class="stat-value">5 <span>+</span></strong>
+            <p class="stat-label">лет успешной работы</p>
+          </li>
+          <li>
+            <strong class="stat-value">100 <span>+</span></strong>
+            <p class="stat-label">уникальных блюд в меню для любого формата</p>
+          </li>
+          <li>
+            <strong class="stat-value">1000 <span>+</span></strong>
+            <p class="stat-label">гостей на одном банкете — не предел для нас</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="about">
-      <p>О нас</p>
-      <h2>Мы поможем сделать ваше мероприятие особенным, чтобы ваши гости запомнили праздник надолго.</h2>
-      <p>
-        Nordic — это 5 лет успешной работы, которые начинаются с небольшого закрытого проекта в рамках студии и авторского курса. С каждым годом мы совершенствуем сервис, расширяем команду и создаём уникальные гастрономические концепции.
-      </p>
-      <p>
-        Наша команда выезжает на мероприятия от 15 до 1000 гостей. Мы работаем в Санкт-Петербурге, Ленинградской области и других регионах. Высокий уровень обслуживания, эстетика подачи и безупречный вкус — наш главный стандарт.
-      </p>
-      <a href="#chef">Подробнее о компании</a>
-
-      <ul>
-        <li>
-          <strong>200 +</strong>
-          <p>довольных постоянных клиентов</p>
-        </li>
-        <li>
-          <strong>5 +</strong>
-          <p>лет успешной работы</p>
-        </li>
-        <li>
-          <strong>100 +</strong>
-          <p>уникальных блюд в меню для любого формата</p>
-        </li>
-        <li>
-          <strong>1000 +</strong>
-          <p>гостей на одном банкете — не предел для нас</p>
-        </li>
-      </ul>
+    <section class="section" id="chef">
+      <div class="container chef-grid">
+        <figure class="chef-photo">
+          <img src="img/chef.jpg" alt="Шеф-повар Игорь Васильев за работой на кухне" width="460" height="520">
+        </figure>
+        <div class="chef-info">
+          <h2 class="sr-only">Слово шеф-повара</h2>
+          <blockquote class="chef-quote">
+            <p>
+              Мы почувствовали, что должны снова бросить себе вызов: ресторан Nordic завоевал признание многих гостей, а значит настало время удивлять их чаще, выезжая с кейтерингом на разные мероприятия, наша кухня — это настоящая феерия вкусов, праздник для всех любителей гастрономических приключений.
+            </p>
+          </blockquote>
+          <p class="chef-post">Шеф-повар ресторана</p>
+          <p class="chef-name">Игорь Васильев</p>
+        </div>
+      </div>
     </section>
 
-    <section id="chef">
-      <h2>Цитата шеф-повара</h2>
-      <blockquote>
-        <p>
-          Мы почувствовали, что должны снова бросить себе вызов: ресторан Nordic завоевал признание многих гостей, а значит настало время удивлять их чаще, выезжая с кейтерингом на разные мероприятия, наша кухня — это настоящая феерия вкусов, праздник для всех любителей гастрономических приключений.
-        </p>
-      </blockquote>
-      <p>Шеф-повар ресторана</p>
-      <p>Игорь Васильев</p>
+    <section class="banner">
+      <h2 class="sr-only">Видео о нашей кухне</h2>
+      <div class="banner-box">
+        <img src="img/video-cover.jpg" alt="Подача авторского блюда" width="1440" height="520">
+        <button class="play-btn" type="button">
+          <span class="sr-only">Смотреть видео</span>
+          ▶
+        </button>
+      </div>
     </section>
 
-    <section id="services">
-      <p>Почему мы</p>
-      <h2>Мы считаем, что каждое событие особенное и заслуживает стильного празднования.</h2>
-      <ul>
-        <li>
-          <p>
-            Вся наша команда состоит из профессионалов сферы общественного питания, которые вкладывают в свою работу многолетний опыт, знания и ответственное отношение.
-          </p>
-        </li>
-        <li>
-          <p>
-            Мы без труда адаптируемся к вашим требованиям, и каждый заказ выполняется в соответствии со всеми высокими стандартами качества и презентабельности.
-          </p>
-        </li>
-        <li>
-          <p>
-            Ваши пожелания всегда для нас на первом месте, и мы можем предложить вам гибкие решения, чтобы удовлетворить ваши вкусы и бюджет.
-          </p>
-        </li>
-        <li>
-          <p>
-            Мы внимательно относимся к каждой детали и с радостью подбираем уникальное меню, учитывая все предпочтения и бюджет мероприятия.
-          </p>
-        </li>
-      </ul>
+    <section class="section" id="services">
+      <div class="container">
+        <div class="two-col">
+          <span class="label">Почему мы</span>
+          <div class="col-content">
+            <h2 class="section-heading">
+              Мы считаем, что каждое событие особенное и заслуживает стильного празднования.
+            </h2>
+            <ul class="advantages">
+              <li class="advantage-item">
+                <span class="advantage-icon" aria-hidden="true">01</span>
+                <p>
+                  Вся наша команда состоит из профессионалов сферы общественного питания, которые вкладывают в свою работу многолетний опыт, знания и ответственное отношение.
+                </p>
+              </li>
+              <li class="advantage-item">
+                <span class="advantage-icon" aria-hidden="true">02</span>
+                <p>
+                  Мы без труда адаптируемся к вашим требованиям, и каждый заказ выполняется в соответствии со всеми высокими стандартами качества и презентабельности.
+                </p>
+              </li>
+              <li class="advantage-item">
+                <span class="advantage-icon" aria-hidden="true">03</span>
+                <p>
+                  Ваши пожелания всегда для нас на первом месте, и мы можем предложить вам гибкие решения, чтобы удовлетворить ваши вкусы и бюджет.
+                </p>
+              </li>
+              <li class="advantage-item">
+                <span class="advantage-icon" aria-hidden="true">04</span>
+                <p>
+                  Мы внимательно относимся к каждой детали и с радостью подбираем уникальное меню, учитывая все предпочтения и бюджет мероприятия.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="events">
-      <p>СМИ о нас</p>
-      <h2>Публикации в прессе</h2>
-      <blockquote>
-        <p>
-          Ресторан Nordic подготовил дегустационный сет, в котором вкус новой северной кухни обогащён нюансами гастрономических традиций Азии, Африки и Америки....
-        </p>
-      </blockquote>
-      <p>Forbes</p>
+    <section class="press" id="events">
+      <div class="container">
+        <span class="press-tag">СМИ о нас</span>
+        <h2 class="sr-only">Отзывы СМИ</h2>
+        <blockquote class="press-quote">
+          <p>
+            Ресторан Nordic подготовил дегустационный сет, в котором вкус новой северной кухни обогащён нюансами гастрономических традиций Азии, Африки и Америки....
+          </p>
+        </blockquote>
+        <div class="press-bar">
+          <strong class="press-logo">Forbes</strong>
+          <div class="press-nav">
+            <button class="circle-btn" type="button">
+              <span class="sr-only">Предыдущая цитата</span>←
+            </button>
+            <button class="circle-btn" type="button">
+              <span class="sr-only">Следующая цитата</span>→
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer id="contacts">
-    <p>© 2026 Нордик кейтеринг</p>
-    <a href="tel:+79211234567">+7 921 123 45 67</a>
-    <a href="mailto:contact@nordic-catering.ru">contact@nordic-catering.ru</a>
+  <footer class="footer" id="places">
+    <div class="container footer-inner">
+      <p>© 2026 Нордик кейтеринг</p>
+      <div class="footer-contacts">
+        <a href="tel:+79211234567">+7 921 123 45 67</a>
+        <a href="mailto:contact@nordic-catering.ru">contact@nordic-catering.ru</a>
+      </div>
+      <ul class="footer-pages">
+        <li><a href="grid.html">CSS Grid</a></li>
+        <li><a href="form.html">Регистрация</a></li>
+        <li><a href="demo.html">Анимация</a></li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
