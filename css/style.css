@@ -608,3 +608,11 @@ input[type="checkbox"]:checked + span {
 }
 
 .pe-list li:nth-child(odd) {
+  background-color: var(--color-surface);
+}
+
+.pe-list li:nth-child(even) {
+  background-color: #e5e7eb;
+}
+
+.pe-list input:checked + span,
